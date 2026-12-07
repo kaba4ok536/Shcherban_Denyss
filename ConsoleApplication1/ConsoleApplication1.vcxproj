@@ -142,6 +142,7 @@
     <ClCompile Include="ConsoleApplication1.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <Text Include="branch.txt" />
     <Text Include="test.txt" />
     <Text Include="test1.txt" />
   </ItemGroup>

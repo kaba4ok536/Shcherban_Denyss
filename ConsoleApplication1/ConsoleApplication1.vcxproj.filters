@@ -22,5 +22,6 @@
   <ItemGroup>
     <Text Include="test.txt" />
     <Text Include="test1.txt" />
+    <Text Include="branch.txt" />
   </ItemGroup>
 </Project>
